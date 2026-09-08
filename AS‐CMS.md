@@ -28,4 +28,4 @@ Mein Ziel
 Das AS-CMS soll Menschen dabei unterstützen, ihre eigene Website einfach, sicher und ohne unnötige Hürden zu verwalten. Ganz gleich, ob private Homepage, Vereinsseite, Firmenauftritt oder umfangreiches Internetprojekt – das System soll leicht verständlich sein, Freude bei der Bedienung machen und dennoch genügend Möglichkeiten für zukünftige Erweiterungen bieten.
 
 Das AS-CMS wurde nicht entwickelt, um das größte oder komplizierteste System zu sein – sondern eines der verständlichsten.
-<a href="https://ascms.de" target="_blank">Zum --> AS-CMS</a>
+<div style="text-align:center;"><a href="https://ascms.de" target="_blank" rel="noopener noreferrer">Zum AS-CMS</a></div>
