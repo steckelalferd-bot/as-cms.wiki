@@ -16,9 +16,3 @@ Ein CMS ist immer ein sicherheitskritisches System, weil es Inhalte, Benutzer, R
 - Nicht benötigte Plugins sollten deaktiviert oder entfernt werden.
 - Backups sollten regelmäßig erstellt werden.
 
-## Sensible Dateien
-
-Die wichtigste lokale Konfigurationsdatei ist:
-
-```text
-system/config.php
